@@ -2,6 +2,8 @@
 
 A React + Vite project built while learning component-based architecture in React—extracting data from an array of objects (`jobData`) and passing it from parent (`App`) to child (`Card`) components via props to render job listing cards.
 
+**Live Demo:** [https://cardreactcomp.netlify.app/](https://cardreactcomp.netlify.app/)
+
 ## Features
 
 - Reusable `Card` component receiving dynamic props (`logo`, `company`, `posted`, `designation`, `jobtype`, `experience`, `salary`, `location`)
